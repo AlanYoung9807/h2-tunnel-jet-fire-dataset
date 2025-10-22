@@ -1,0 +1,34 @@
+# Global metadata for one test campaign or a single test (update values as needed)
+test_id: T001
+date: 2025-06-01
+tunnel:
+  height_m: 3.00         # Ht
+  width_m: 4.00
+  span_m: 20.0           # length covered or effective span
+  hydraulic_diameter_m: 3.43
+nozzle:
+  diameter_m: 0.010
+  height_from_floor_m: 1.20
+  discharge_coefficient: 0.95
+  type: "sharp-edged orifice"
+gas:
+  species: "H2"
+  purity: 0.999
+  LHV_MJ_per_kg: 120.0
+initial_conditions:
+  tank_pressure_Pa: 20_000_000
+  tank_temperature_K: 293.15
+  ambient_pressure_Pa: 101_325
+  ambient_temperature_K: 293.15
+  RH_percent: 40
+instrumentation:
+  tc_sampling_Hz: 50
+  tc_model: "K-type, 0.25 mm bead"
+  notes: "ceiling-mounted array; shielded from direct radiation by small shrouds"
+events:
+  t0_definition: "ignition"   # or first ΔT > threshold
+  notes: "high-speed video synced via flash at t=0"
+units:
+  temperature: "K"            # or "degC" (if using ΔT, please state)
+  coordinates: "m"
+  time: "s"
